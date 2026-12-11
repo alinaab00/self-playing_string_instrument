@@ -3,7 +3,7 @@
 #include <iomanip>
 #include <string>
 
-// ===== БЛОК КАЛИБРОВКИ =====
+//  БЛОК КАЛИБРОВКИ 
 
 // Калибровочная нота
 const int CALIBRATION_MIDI = 53;
@@ -14,7 +14,7 @@ const float CALIBRATION_LENGTH_MM = 826.0;
 // Длина струны в начальном положении HOME, мм
 const float HOME_LENGTH_MM = 826.0;
 
-// ===== ЭКСПЕРИМЕНТАЛЬНАЯ КАЛИБРОВКА МЕХАНИКИ =====
+// ЭКСПЕРИМЕНТАЛЬНАЯ КАЛИБРОВКА МЕХАНИКИ 
 
 // По измерению коллеги:
 // 800 импульсов STEP соответствуют 205 мм
@@ -29,14 +29,14 @@ const float PULSES_PER_MM =
 const float MAX_TRAVEL_MM = 826.0;
 
 
-// ===== ПЕРЕВОД MIDI В ЧАСТОТУ =====
+//  ПЕРЕВОД MIDI В ЧАСТОТУ 
 
 float midiToFrequency(int midiNote) {
     return 440.0 * pow(2.0, (midiNote - 69) / 12.0);
 }
 
 
-// ===== ПЕРЕВОД ЧАСТОТЫ В ДЛИНУ СТРУНЫ =====
+// ПЕРЕВОД ЧАСТОТЫ В ДЛИНУ СТРУНЫ 
 
 float frequencyToLength(float frequencyHz) {
 
@@ -48,7 +48,7 @@ float frequencyToLength(float frequencyHz) {
 }
 
 
-// ===== ПЕРЕВОД ДЛИНЫ В КООРДИНАТУ =====
+//  ПЕРЕВОД ДЛИНЫ В КООРДИНАТУ 
 
 long lengthToSteps(float targetLengthMM) {
 
@@ -59,7 +59,7 @@ long lengthToSteps(float targetLengthMM) {
 }
 
 
-// ===== НАЗВАНИЕ НОТЫ =====
+//  НАЗВАНИЕ НОТЫ 
 
 std::string getNoteName(int midiNote) {
 
@@ -75,7 +75,7 @@ std::string getNoteName(int midiNote) {
 }
 
 
-// ===== ГЛАВНАЯ ПРОГРАММА =====
+//  ГЛАВНАЯ ПРОГРАММА
 
 int main() {
 
